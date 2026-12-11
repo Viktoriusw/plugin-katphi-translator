@@ -1,0 +1,42 @@
+{
+  "id": "translator",
+  "name": "Katphi Translator",
+  "description": "Traductor de páginas web que funciona en tu equipo: el texto nunca sale del navegador. Usa el motor Bergamot y los modelos de Firefox Translations, que se descargan una vez por idioma.",
+  "version": "1.0.1",
+  "author": "Katphi Team",
+  "category": "productivity",
+  "tags": [
+    "translator",
+    "traductor",
+    "translate",
+    "privacy",
+    "offline"
+  ],
+  "price": 0,
+  "currency": "EUR",
+  "billing_cycle": "free",
+  "trial_days": 0,
+  "features": [
+    "Traducción 100 % local con Bergamot (Marian NMT en WebAssembly)",
+    "Más de 50 idiomas, con pivote por el inglés cuando no hay modelo directo",
+    "Detección automática del idioma (CLD2)",
+    "Conserva el formato de la página y traduce el contenido que se carga después",
+    "Traducir siempre / nunca por idioma y por sitio",
+    "Traducción de texto seleccionado",
+    "Modelos descargados bajo demanda y disponibles sin conexión"
+  ],
+  "dependencies": [],
+  "compatibility": ">=3.6.2",
+  "premium": false,
+  "icon": "translate",
+  "screenshots": [],
+  "permissions": [
+    "network",
+    "ui_modification"
+  ],
+  "min_browser_version": "3.6.2",
+  "max_browser_version": "999.0.0",
+  "changelog": {
+    "1.0.0": "Primera versión"
+  }
+}
