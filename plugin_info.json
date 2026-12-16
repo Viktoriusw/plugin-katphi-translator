@@ -13,8 +13,6 @@
     "offline"
   ],
   "price": 0,
-  "currency": "EUR",
-  "billing_cycle": "free",
   "trial_days": 0,
   "features": [
     "Traducción 100 % local con Bergamot (Marian NMT en WebAssembly)",
